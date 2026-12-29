@@ -22,7 +22,7 @@ This skill covers both fetching EDGAR data (the `get_sec_filings` tool and the b
 | DEF 14A | Annual (proxy) | Executive comp, board composition, shareholder proposals | Governance quality signal |
 | Form 4 | Within 2 days | Insider buys / sells | Insider conviction signal |
 | 13F | Quarterly | Institutional holdings >$100M AUM | Smart money positioning |
-| SC 13D/G | Event-driven | >5% ownership stake disclosure | Activist / strategic investor signal |
+| SCHEDULE 13D/G (up to December 2024: SC 13D/G) | Event-driven | >5% ownership stake disclosure | Activist / strategic investor signal |
 
 ## EDGAR Data Access
 
@@ -254,7 +254,7 @@ def score_insider_activity(transactions, lookback_days=90):
 - Top 10 holder concentration: >50% = concentrated, vulnerable to single-fund redemption
 - New positions initiated this quarter: smart money entering
 - Positions closed this quarter: smart money exiting
-- Activist stakes (SC 13D): potential for corporate action catalyst
+- Activist stakes (SCHEDULE 13D): potential for corporate action catalyst
 
 **Institutional quality tiers:**
 1. **Tier 1 — Conviction signals**: Berkshire, Baupost, Greenlight, Pershing Square, Tiger Global

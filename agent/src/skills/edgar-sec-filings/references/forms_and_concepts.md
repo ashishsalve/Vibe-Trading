@@ -14,8 +14,8 @@ Pass to the tool's `form` parameter (case-insensitive).
 | `DEF 14A` | Definitive proxy statement — exec comp, board, shareholder proposals | Annual |
 | `4` | Insider transaction (Section 16) — insider buys/sells | Within ~2 business days |
 | `13F-HR` | Institutional holdings (>$100M AUM) | Quarterly |
-| `SC 13D` | >5% activist/strategic ownership stake | Event-driven |
-| `SC 13G` | >5% passive ownership stake | Event-driven |
+| `SCHEDULE 13D` | >5% activist/strategic ownership stake (older filings, up to December 2024: `SC 13D`) | Event-driven |
+| `SCHEDULE 13G` | >5% passive ownership stake (older filings, up to December 2024: `SC 13G`) | Event-driven |
 | `S-1` | Registration statement (IPO) | One-time |
 | `424B` | Prospectus | As filed |
 | `20-F` | Annual report for foreign private issuers | Annual |
